@@ -155,7 +155,20 @@
             }
 
 
+            ///////////////////////////////////////////////////////////////////////////////////
 
+            // Task 9: Round Up / Round Down Explorer
+
+            Console.Write("Enter a decimal number: ");
+            double num = double.Parse(Console.ReadLine());
+
+            double rounded = Math.Round(num);
+            double roundedUp = Math.Ceiling(num);
+            double roundedDown = Math.Floor(num);
+
+            Console.WriteLine("Rounded (nearest): " + rounded);
+            Console.WriteLine("Rounded Up: " + roundedUp);
+            Console.WriteLine("Rounded Down: " + roundedDown);
 
 
 
