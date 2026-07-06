@@ -49,6 +49,27 @@
 
             Console.WriteLine("Subscription ends on: " + endDate.ToString("yyyy-MM-dd"));
 
+            /////////////////////////////////////////////////////////////////////////////////
+
+            // Task 5: Grade Rounding System
+
+            Console.Write("Enter your exam score: ");
+            double score = double.Parse(Console.ReadLine());
+
+            double roundedScore = Math.Round(score);
+
+            Console.WriteLine("Rounded Score: " + roundedScore);
+
+            if (roundedScore >= 60)
+            {
+                Console.WriteLine("Result: Pass");
+            }
+            else
+            {
+                Console.WriteLine("Result: Fail");
+            }
+
+            ////////////////////////////////////////////////////////
 
 
 
