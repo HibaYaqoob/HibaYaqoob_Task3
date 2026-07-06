@@ -71,7 +71,33 @@
 
             ////////////////////////////////////////////////////////
 
+            // Task 6: Password Strength Checker
 
+
+            Console.Write("Enter password: ");
+            string password = Console.ReadLine();
+
+            bool isLongEnough = password.Length >= 8;
+            bool containsForbidden = password.ToLower().Contains("password");
+
+            if (isLongEnough && !containsForbidden)
+            {
+                Console.WriteLine("Strong");
+            }
+            else
+            {
+                Console.WriteLine("Weak");
+
+                if (!isLongEnough)
+                {
+                    Console.WriteLine("Reason: Password is too short.");
+                }
+
+                if (containsForbidden)
+                {
+                    Console.WriteLine("Reason: Password contains forbidden word.");
+                }
+            }
 
 
         }
