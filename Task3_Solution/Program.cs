@@ -40,7 +40,14 @@
 
             ///////////////////////////////////////////////////////////
 
+            // Task 4:Subscription End Date
 
+            Console.Write("Enter free trial days: ");
+            int days = int.Parse(Console.ReadLine());
+
+            DateTime endDate = DateTime.Today.AddDays(days);
+
+            Console.WriteLine("Subscription ends on: " + endDate.ToString("yyyy-MM-dd"));
 
 
 
