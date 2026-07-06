@@ -195,6 +195,50 @@
             }
 
 
+            ///////////////////////////////////////////////////////////////////
+
+
+            // Task 11: One-Time Password (OTP) Generator
+
+            Random random = new Random();
+            int otp = random.Next(1000, 10000);
+
+            Console.WriteLine("Your OTP is: " + otp);
+
+            int attempts = 0;
+            bool verified = false;
+
+            while (attempts < 3 && !verified)
+            {
+                try
+                {
+                    Console.Write("Enter the OTP: ");
+                    int userOtp = int.Parse(Console.ReadLine());
+
+                    if (userOtp == otp)
+                    {
+                        Console.WriteLine("Verified");
+                        verified = true;
+                    }
+                    else
+                    {
+                        attempts++;
+                        Console.WriteLine("Incorrect OTP.");
+                    }
+                }
+                catch
+                {
+                    attempts++;
+                    Console.WriteLine("Invalid input. Numbers only.");
+                }
+            }
+
+            if (!verified)
+            {
+                Console.WriteLine("Verification Failed");
+            }
+
+
 
 
         }
