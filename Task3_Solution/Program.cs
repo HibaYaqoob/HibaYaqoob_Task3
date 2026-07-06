@@ -171,6 +171,28 @@
             Console.WriteLine("Rounded Down: " + roundedDown);
 
 
+            ////////////////////////////////////////////////////////////////
+
+            // Task 10: Word Position Finder
+
+            Console.Write("Enter a full sentence: ");
+            string sentence = Console.ReadLine();
+
+            Console.Write("Enter a word to search: ");
+            string word = Console.ReadLine();
+
+            int firstIndex = sentence.IndexOf(word);
+            int lastIndex = sentence.LastIndexOf(word);
+
+            if (firstIndex == -1)
+            {
+                Console.WriteLine("Word not found in the sentence.");
+            }
+            else
+            {
+                Console.WriteLine("First occurrence position: " + firstIndex);
+                Console.WriteLine("Last occurrence position: " + lastIndex);
+            }
 
 
 
