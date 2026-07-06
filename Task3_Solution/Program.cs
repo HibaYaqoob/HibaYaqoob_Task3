@@ -27,6 +27,21 @@
             Console.WriteLine("Square Root: " + Math.Sqrt(n));
 
             ////////////////////////////////////////////////////////////////////
+            ///
+
+            // Task 3: Name Formate
+
+            Console.Write("Enter your full name: ");
+            string name = Console.ReadLine();
+
+            Console.WriteLine("Uppercase: " + name.ToUpper());
+            Console.WriteLine("Lowercase: " + name.ToLower());
+            Console.WriteLine("Character count: " + name.Length);
+
+            ///////////////////////////////////////////////////////////
+
+
+
 
 
 
