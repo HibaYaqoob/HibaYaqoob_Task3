@@ -240,6 +240,35 @@
 
 
 
+            /////////////////////////////////////////////////////////////////////////////
+
+
+            // Task 12: Birthday Insights
+
+            try
+            {
+                Console.Write("Enter your date of birth (yyyy-MM-dd): ");
+                DateTime birthDate = DateTime.Parse(Console.ReadLine());
+
+                DateTime today = DateTime.Today;
+
+                int age = today.Year - birthDate.Year;
+
+                if (today.Month < birthDate.Month ||
+                   (today.Month == birthDate.Month && today.Day < birthDate.Day))
+                {
+                    age--;
+                }
+
+                Console.WriteLine("Age: " + age + " years");
+                Console.WriteLine("Day of Birth: " + birthDate.DayOfWeek);
+            }
+            catch
+            {
+                Console.WriteLine("Invalid date format.");
+            }
+
+
 
         }
     }
