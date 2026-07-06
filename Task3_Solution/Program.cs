@@ -17,6 +17,20 @@
             Console.WriteLine("Absolate difference: " + Math.Abs(result));
 
             /////////////////////////////////////////////////////////////////// 
+
+            // Task 2: Power & Root Explorer
+
+            Console.Write("Enter the first number: ");
+            double n = double.Parse(Console.ReadLine());
+
+            Console.WriteLine("Square: " + Math.Pow(n, 2));
+            Console.WriteLine("Square Root: " + Math.Sqrt(n));
+
+            ////////////////////////////////////////////////////////////////////
+
+
+
+
         }
     }
 }
