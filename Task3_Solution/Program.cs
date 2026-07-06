@@ -99,6 +99,31 @@
                 }
             }
 
+            ////////////////////////////////////////////////////////////////////////////////
+
+
+            // Task 7: Clean Name Comparator
+
+            Console.Write("Enter first name: ");
+            string name1 = Console.ReadLine();
+
+            Console.Write("Enter second name: ");
+            string name2 = Console.ReadLine();
+
+            string clean1 = name1.Trim().ToUpper();
+            string clean2 = name2.Trim().ToUpper();
+
+            if (clean1 == clean2)
+            {
+                Console.WriteLine("Match");
+            }
+            else
+            {
+                Console.WriteLine("No Match");
+            }
+
+
+
 
         }
     }
